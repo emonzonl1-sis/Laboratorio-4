@@ -1,0 +1,68 @@
+/* Estilos generales del cuerpo de la página */
+body {
+  font-family: Arial, sans-serif;              /* Fuente legible y estándar */
+  background-color: #0a1520;                   /* Color de fondo oscuro */
+  display: flex;                               /* Uso de Flexbox para centrar contenido */
+  justify-content: center;                     /* Centra horizontalmente */
+  align-items: center;                         /* Centra verticalmente */
+  height: 100vh;                               /* Altura total de la ventana del navegador */
+  margin: 0;                                   /* Elimina márgenes por defecto */
+}
+
+/* Estilos del contenedor principal de la calculadora */
+.calculadora {
+  background-color: #3dc9b2;                   /* Color de fondo de la calculadora */
+  padding: 30px;                               /* Espaciado interno */
+  border-radius: 10px;                         /* Bordes redondeados */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);      /* Sombra para dar profundidad */
+  text-align: center;                          /* Centra el texto dentro del contenedor */
+  width: 300px;                                /* Ancho fijo de la calculadora */
+}
+
+/* Estilo del título */
+h1 {
+  margin-bottom: 20px;                         /* Espacio debajo del título */
+  color: #000000;                              /* Color del texto (negro) */
+}
+
+/* Estilos para los campos de entrada */
+input {
+  width: 90%;                                  /* Ancho relativo al contenedor */
+  padding: 10px;                               /* Espaciado interno */
+  margin: 10px 0;                              /* Espaciado vertical entre inputs */
+  font-size: 16px;                             /* Tamaño de letra adecuado */
+  border: 1px solid #ccc;                      /* Borde gris claro */
+  border-radius: 5px;                          /* Bordes redondeados */
+}
+
+/* Contenedor de los botones de operaciones */
+.botones {
+  display: flex;                               /* Flexbox para alinear los botones */
+  justify-content: space-between;             /* Espacio uniforme entre botones */
+  margin-top: 10px;                            /* Separación con los inputs */
+}
+
+/* Estilos para los botones */
+button {
+  padding: 10px 15px;                          /* Espaciado interno */
+  font-size: 18px;                             /* Tamaño del texto */
+  background-color: #007bff;                   /* Color azul de fondo */
+  border: none;                                /* Sin borde */
+  color: white;                                /* Texto blanco */
+  border-radius: 5px;                          /* Bordes redondeados */
+  cursor: pointer;                             /* Cambia el cursor al pasar sobre el botón */
+  width: 60px;                                 /* Ancho fijo */
+  transition: background-color 0.3s ease;      /* Transición suave al pasar el mouse */
+}
+
+/* Efecto al pasar el mouse por encima del botón */
+button:hover {
+  background-color: #0a1520;                   /* Cambia el color de fondo al pasar el cursor */
+}
+
+/* Estilo del área donde se muestra el resultado */
+.resultado {
+  margin-top: 20px;                            /* Espacio encima del resultado */
+  font-size: 18px;                             /* Tamaño del texto del resultado */
+  color: #444;                                 /* Color gris oscuro del texto */
+}

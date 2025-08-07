@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- Declaración del tipo de documento HTML5 -->
+<html lang="es">
+<!-- Indica que el contenido está en español -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Establece la codificación de caracteres como UTF-8 -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Permite que la página se adapte correctamente a dispositivos móviles -->
+
+  <title>Calculadora Básica</title>
+  <!-- Título que aparecerá en la pestaña del navegador -->
+
+  <link rel="stylesheet" href="/css/estilos.css">
+  <!-- Enlace al archivo CSS externo que contiene los estilos de la calculadora -->
+</head>
+
+<body>
+  <main>
+    <!-- Etiqueta principal del contenido -->
+
+    <section class="calculadora">
+      <!-- Sección que agrupa todos los elementos de la calculadora -->
+
+      <h1>Calculadora</h1>
+      <!-- Título principal visible de la calculadora -->
+
+      <input type="text" id="num1" placeholder="Ingrese el primer número">
+      <!-- Campo de entrada para el primer número, con id para ser accedido desde JavaScript -->
+
+      <input type="text" id="num2" placeholder="Ingrese el segundo número">
+      <!-- Campo de entrada para el segundo número -->
+
+      <div class="botones">
+        <!-- Contenedor de los botones de operaciones -->
+
+        <button id="btnSumar">+</button>
+        <!-- Botón para sumar los dos números -->
+
+        <button id="btnRestar">-</button>
+        <!-- Botón para restar los dos números -->
+
+        <button id="btnMultiplicar">*</button>
+        <!-- Botón para multiplicar los dos números -->
+
+        <button id="btnDividir">/</button>
+        <!-- Botón para dividir los dos números -->
+      </div>
+
+      <div id="resultado" class="resultado">Resultado: </div>
+      <!-- Div donde se mostrará el resultado de la operación -->
+    </section>
+  </main>
+
+  <script src="/js/script.js"></script>
+  <!-- Enlace al archivo JavaScript externo que contiene la funcionalidad de la calculadora -->
+</body>
+</html>
